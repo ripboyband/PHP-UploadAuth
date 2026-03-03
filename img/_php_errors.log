@@ -1,0 +1,96 @@
+[03-Mar-2026 09:42:07 UTC] PHP Warning:  require(/home/kills/htdocs/kills.pw/img/app/pages/home.php): Failed to open stream: No such file or directory in /home/kills/htdocs/kills.pw/img/index.php on line 39
+[03-Mar-2026 09:42:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/kills/htdocs/kills.pw/img/index.php on line 39
+
+FATAL: Array
+(
+    [type] => 1
+    [message] => Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown
+    [file] => /home/kills/htdocs/kills.pw/img/index.php
+    [line] => 39
+)
+[03-Mar-2026 09:42:09 UTC] PHP Warning:  require(/home/kills/htdocs/kills.pw/img/app/pages/home.php): Failed to open stream: No such file or directory in /home/kills/htdocs/kills.pw/img/index.php on line 39
+[03-Mar-2026 09:42:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/kills/htdocs/kills.pw/img/index.php on line 39
+
+FATAL: Array
+(
+    [type] => 1
+    [message] => Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown
+    [file] => /home/kills/htdocs/kills.pw/img/index.php
+    [line] => 39
+)
+[03-Mar-2026 09:42:09 UTC] PHP Warning:  require(/home/kills/htdocs/kills.pw/img/app/pages/home.php): Failed to open stream: No such file or directory in /home/kills/htdocs/kills.pw/img/index.php on line 39
+[03-Mar-2026 09:42:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/kills/htdocs/kills.pw/img/index.php on line 39
+
+FATAL: Array
+(
+    [type] => 1
+    [message] => Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown
+    [file] => /home/kills/htdocs/kills.pw/img/index.php
+    [line] => 39
+)
+[03-Mar-2026 09:43:26 UTC] PHP Warning:  require(/home/kills/htdocs/kills.pw/img/app/pages/home.php): Failed to open stream: No such file or directory in /home/kills/htdocs/kills.pw/img/index.php on line 39
+[03-Mar-2026 09:43:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/kills/htdocs/kills.pw/img/index.php on line 39
+
+FATAL: Array
+(
+    [type] => 1
+    [message] => Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown
+    [file] => /home/kills/htdocs/kills.pw/img/index.php
+    [line] => 39
+)
+[03-Mar-2026 09:43:27 UTC] PHP Warning:  require(/home/kills/htdocs/kills.pw/img/app/pages/home.php): Failed to open stream: No such file or directory in /home/kills/htdocs/kills.pw/img/index.php on line 39
+[03-Mar-2026 09:43:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/kills/htdocs/kills.pw/img/index.php on line 39
+
+FATAL: Array
+(
+    [type] => 1
+    [message] => Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown
+    [file] => /home/kills/htdocs/kills.pw/img/index.php
+    [line] => 39
+)
+[03-Mar-2026 09:43:27 UTC] PHP Warning:  require(/home/kills/htdocs/kills.pw/img/app/pages/home.php): Failed to open stream: No such file or directory in /home/kills/htdocs/kills.pw/img/index.php on line 39
+[03-Mar-2026 09:43:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/kills/htdocs/kills.pw/img/index.php on line 39
+
+FATAL: Array
+(
+    [type] => 1
+    [message] => Uncaught Error: Failed opening required '/home/kills/htdocs/kills.pw/img/app/pages/home.php' (include_path='.:/usr/share/php') in /home/kills/htdocs/kills.pw/img/index.php:39
+Stack trace:
+#0 {main}
+  thrown
+    [file] => /home/kills/htdocs/kills.pw/img/index.php
+    [line] => 39
+)
