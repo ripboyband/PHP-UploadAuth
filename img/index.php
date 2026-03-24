@@ -6,15 +6,6 @@ require_once __DIR__ . '/app/config.php';
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 $path = is_string($path) ? $path : '/';
 
-/**
- * If app is under /img, incoming paths look like:
- *   /img
- *   /img/
- *   /img/admin
- * We strip BASE_PATH so routing becomes:
- *   /
- *   /admin
- */
 if (BASE_PATH !== '') {
   if ($path === BASE_PATH) {
     $path = '/';
@@ -23,7 +14,6 @@ if (BASE_PATH !== '') {
   }
 }
 
-// normalize trailing slash
 $route = rtrim($path, '/');
 if ($route === '') $route = '/';
 
